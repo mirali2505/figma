@@ -1,0 +1,415 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.main-header {
+  display: flex;
+  height: 84px;
+  margin-top: 3em;
+  background-color: #f5f7fa;
+  align-items: center;
+}
+
+.header-logo {
+  margin-left: 40px;
+  margin-right: 10em;
+}
+
+.header-link {
+  display: flex;
+}
+
+.header-link a {
+  text-decoration: none;
+  color: black;
+  margin: 20px;
+}
+
+.header-button {
+  margin-left: 7em;
+  gap: 40px;
+}
+
+#login-b {
+  color: green;
+  background-color: #f5f7fa;
+  border: none;
+}
+
+#sign-b {
+  width: 91px;
+  height: 40px;
+  color: antiquewhite;
+  background-color: green;
+  border-radius: 6px;
+  border: none;
+  margin-left: 20px;
+}
+
+.hero-section {
+  height: 599px;
+  width: 1250px;
+  background-color: #f5f7fa;
+  padding-left: 144px;
+  padding-bottom: 96px;
+  padding-right: 144px;
+  padding-top: 96px;
+  gap: 104px;
+  display: flex;
+}
+
+.hero-content p {
+  font-size: 64px;
+  font-weight: 600;
+  margin-top: 30px;
+}
+
+#inner-line {
+  margin-top: 20px;
+}
+
+#hero-button {
+  background-color: green;
+  color: beige;
+  border-radius: 4px;
+  border: none;
+  height: 30px;
+  width: 64px;
+  margin-top: 20px;
+}
+
+.hero-img {
+  margin-bottom: 20em;
+}
+
+.client {
+  height: 190px;
+  width: 1250px;
+}
+
+.client-content h1 {
+  margin-top: 2em;
+}
+
+.client-content p {
+  line-height: 50px;
+}
+
+.client-logo {
+  justify-content: space-between;
+  display: flex;
+  margin-left: 9em;
+  margin-right: 9em;
+  margin-top: 30px;
+}
+
+.community {
+  height: 416px;
+  width: 1250px;
+  margin-top: 30px;
+}
+
+.inner-community-text p {
+  line-height: 30px;
+}
+
+.community-frame {
+  justify-content: space-between;
+  display: flex;
+  margin-left: 70px;
+  margin-right: 70px;
+  margin-top: 20px;
+}
+
+.frame-1 {
+  border: 1px solid;
+  width: 299px;
+  height: 260px;
+  padding: auto;
+  line-height: 2em;
+  background-color: #fdfbfb;
+  border: none;
+  box-shadow: 10px 10px 10px 10px #2f2e2e;
+}
+
+#icon {
+  margin-top: 15px;
+  margin-left: 7em;
+}
+
+.unlock {
+  display: flex;
+  align-items: center;
+}
+
+.unlock-content p {
+  font-display: fallback;
+  width: 500px;
+  line-height: 20px;
+  margin-top: 10px;
+}
+
+#unlock-button {
+  margin-top: 20px;
+  background-color: green;
+  color: white;
+  height: 40px;
+  border: none;
+  width: 100px;
+  border-radius: 4px;
+}
+
+.help {
+  height: 299px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f7fa;
+  margin: 20px;
+}
+
+.help-text {
+  margin-left: 5em;
+  width: 700px;
+}
+
+.help-block {
+  width: 700px;
+}
+
+.block-first,
+.block-second {
+  display: flex;
+  max-height: 40px;
+  max-width: 700px;
+  margin: 70px;
+}
+
+.help-block img {
+  min-width: 30px;
+  min-height: 30px;
+}
+
+.member,
+.clubs,
+.event,
+.payment {
+  display: flex;
+  gap: 10px;
+  box-shadow: 20px;
+  background-color: #f5f7fa;
+}
+
+.calender {
+  width: 1250px;
+  height: 433px;
+  display: flex;
+  margin-top: 3em;
+}
+
+.calender-img {
+  margin-left: 8em;
+}
+
+.calender-text p {
+  line-height: 20px;
+  margin-top: 20px;
+
+}
+
+.calender-text h1 {
+  font-size: 40px;
+
+}
+
+.calender-text {
+  margin-top: 90px;
+  width: 50%;
+}
+
+#calender-button {
+  margin-top: 20px;
+  background-color: green;
+  color: white;
+  height: 40px;
+  border: none;
+  width: 100px;
+  border-radius: 4px;
+}
+
+.customer {
+  height: 390px;
+  width: 1250px;
+  display: flex;
+  margin-top: 30px;
+  background-color: #f5f7fa;
+
+}
+
+.customer-img {
+  margin-left: 70px;
+  margin-top: 50px;
+}
+
+.custemer-content-inner {
+  margin-top: 52px;
+  width: 80%;
+  margin-left: 30px;
+}
+
+.custemer-content-inner h2 {
+  color: green;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.custemer-content-logo {
+  display: flex;
+  margin-left: 30px;
+  justify-content: space-between;
+  margin-right: 150px;
+  margin-top: 30px;
+}
+
+.custemer-content-logo h3 {
+  color: green;
+  margin-top: 15px;
+}
+
+.community-updates {
+  width: 1250px;
+  height: 600px;
+}
+
+.community-updates {
+  margin-top: 40px;
+}
+
+#inner-content-updates {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.community-updates-frame {
+  display: flex;
+  margin-top: 30px;
+  margin-left: 90px;
+  margin-right: 90px;
+  gap: 10px;
+}
+
+#inner-box {
+  border: solid;
+  width: 60%;
+  background-color: #F5F7FA;
+  margin-left: 50px;
+  height: 80%;
+  border-radius: 4px;
+  padding-top: 30px;
+  border: none;
+  backdrop-filter: blur(16px);
+  box-shadow: 8px 8px 8px 8px #232324;
+
+}
+
+#inner-box span {
+  color: green;
+  margin-top: 30px;
+}
+
+footer {
+  min-height: 628px;
+}
+
+.footer-text {
+  text-align: center;
+  max-height: 300px;
+  padding-top: 30px;
+  margin: auto;
+  background-color: #f5f7fa;
+}
+
+.footer-text h1 {
+  font-size: 64px;
+  padding: 20px;
+}
+
+.learn-more {
+  width: 10%;
+  padding: 10px;
+  background-color: green;
+  border-radius: 4px;
+  border: none;
+  color: #f5f7fa;
+}
+
+#email-box {
+  background: #D9DBE1;
+  height: 40px;
+  border-radius: 4px;
+  border: none;
+  width: 200px;
+}
+
+.footer-list {
+  max-height: 324px;
+  background-color: #263238;
+  color: #f5f7fa;
+  margin-top: 20px;
+}
+
+.footer-list {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  max-width: 350px;
+  max-height: 190px;
+  padding-top: 40px;
+}
+
+.icons img {
+  width: 19px;
+  height: 30px;
+  padding-top: 10px;
+}
+
+.footer-logo p {
+  padding-top: 10px;
+}
+
+.icons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 150px;
+
+}
+
+.footer-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 328px;
+  max-width: 635px;
+  padding: 20px;
+}
+
+.company {
+  max-width: 160px;
+  max-height: 200px;
+  gap: 24px;
+  margin: 30px;
+}
+
+.footer-list p {
+  line-height: 2;
+}
+
+.one {
+  margin-bottom: -10em;
+}
